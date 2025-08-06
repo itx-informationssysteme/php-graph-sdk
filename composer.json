@@ -1,9 +1,9 @@
 {
-    "name": "itx/php-graph-sdk",
+    "name": "itx/facebook-php-graph-sdk",
     "description": "Facebook SDK for PHP compatible with PHP8",
     "keywords": ["facebook", "sdk"],
     "type": "library",
-    "homepage": "https://github.com/itx-informationssysteme/php-graph-sdk",
+    "homepage": "https://github.com/itx-informationssysteme/facebook-php-graph-sdk",
     "license": "proprietary",
     "authors": [
         {
